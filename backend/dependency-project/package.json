@@ -1,0 +1,8 @@
+{
+  "name": "dependency-project",
+  "version": "1.0.0",
+  "description": "Testing dependencies without known vulnerabilities",
+  "dependencies": {
+    "is-number": "7.0.0"
+  }
+}

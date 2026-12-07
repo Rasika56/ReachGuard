@@ -1,0 +1,8 @@
+
+fastapi
+uvicorn[standard]
+python-multipart
+requests
+cvss
+
+#These packages provide the API server, development runner, and multipart form-data support required for the frontend's file uploads.

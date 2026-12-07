@@ -1,0 +1,2 @@
+This is not a ZIP file.
+Testing ReachGuard API validation.
