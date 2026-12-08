@@ -1,5 +1,5 @@
 
-from osv_client import query_osv
+from app.osv_client import query_osv
 
 result = query_osv(
     "reachguard-test-package-xyz987",
